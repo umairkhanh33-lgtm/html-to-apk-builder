@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML to APK Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <h1>HTML to APK Builder</h1>
+            <p>Convert your website into an Android app</p>
+        </header>
+
+        <main>
+            <div class="upload-box">
+                <h2>Upload HTML File</h2>
+
+                <input type="file" id="htmlFile" accept=".html,.htm">
+
+                <p>Select your HTML file to get started.</p>
+            </div>
+
+            <div class="app-details">
+                <h2>App Details</h2>
+
+                <input
+                    type="text"
+                    id="appName"
+                    placeholder="Enter App Name"
+                >
+
+                <button id="buildBtn">
+                    Build APK
+                </button>
+            </div>
+
+            <div id="status">
+                Ready to build your app.
+            </div>
+          <div class="preview-box">
+    <h2>Website Preview</h2>
+
+    <iframe id="previewFrame"
+        title="HTML Preview">
+    </iframe>
+          </div>
+        </main>
+
+        <footer>
+            <p>HTML to APK Builder © 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
